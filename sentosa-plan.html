@@ -45,7 +45,6 @@ p{margin:8px 0}
 .t-free{background:var(--ok-soft);color:var(--ok)}
 .t-pay{background:var(--warm-soft);color:var(--warm)}
 .t-in{background:var(--accent-soft);color:var(--accent)}
-.t-sun{background:var(--warn-soft);color:var(--warn)}
 .note{background:var(--warn-soft);border-left:4px solid var(--warn);border-radius:8px;padding:10px 14px;margin:12px 0}
 .tip{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;margin:12px 0}
 .sunset{background:linear-gradient(135deg,var(--sun1),var(--sun2));border-radius:12px;padding:14px 18px;margin:12px 0;color:#2a1608}
@@ -78,11 +77,6 @@ ul.clean li{margin:3px 0}
 .map .sm{font-size:11px;fill:var(--muted)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--muted);justify-content:center;margin-top:6px}
 .legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media (max-width:620px){.cmp{grid-template-columns:1fr}}
-.cmp .card{margin:0}
-.bad{color:var(--warn);font-weight:600}
-.good{color:var(--ok);font-weight:600}
 footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
 @media (max-width:520px){
   h1{font-size:23px}
@@ -100,85 +94,72 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid va
 
 <header>
   <h1>VivoCity + 圣淘沙 日落行</h1>
-  <p class="sub">两人出发：Corporation Rd（649814）＋ Clementi Ave 2（120333）· 傍晚集合，在缆车上看日落，海边散步，回 VivoCity 吃晚饭 · 一路顺着走，不走回头路</p>
+  <p class="sub">出发地：Corporation Rd（649814）、Clementi Ave 2（120333）· 2 人 · 傍晚出发，全程公共交通</p>
 </header>
 
-<!-- ============ 一句话版 ============ -->
-<h2>先看总结</h2>
+<!-- ============ 概览 ============ -->
+<h2>行程概览</h2>
 <div class="card">
-  <p><b>16:40 在 Clementi 地铁站集合</b> → <b>打车直接上花芭山顶</b>（Mount Faber Peak） → 在山顶喝东西、看风景 → <b>18:15 坐缆车一路往南</b>，经过 HarbourFront 不下车，直接到圣淘沙 → <b>18:40 换圣淘沙线缆车往西，正对着海上日落</b> → 天黑前后<b>沿 Siloso 海滩散步</b>到 Beach Station → 坐免费单轨列车<b>回 VivoCity 吃晚饭、逛街</b> → 坐地铁回家，大约 <b>22:00 到家</b>。</p>
+  <p><b>16:45 Clementi 地铁站集合</b> → 地铁到 HarbourFront → <b>VivoCity</b> 小坐 → <b>18:15 从 HarbourFront 坐缆车去圣淘沙</b> → <b>换圣淘沙线缆车往西，迎着海上日落</b> → <b>Siloso 海滩傍晚散步</b> → 免费单轨列车回 <b>VivoCity 吃晚饭</b> → 地铁回家，约 <b>22:00 到家</b>。</p>
 </div>
 <div class="grid">
-  <div class="stat"><b>16:40 集合</b><span>又比上一版晚了 1 小时</span></div>
-  <div class="stat"><b>一路往南走</b><span>山顶 → 港口 → 圣淘沙 → 回 VivoCity，不走回头路</span></div>
-  <div class="stat"><b>户外走路约 25 分钟</b><span>只有海边散步那一段</span></div>
-  <div class="stat"><b>S$65–105 / 人</b><span>含打车、缆车、晚饭</span></div>
+  <div class="stat"><b>约 5 小时</b><span>16:45 集合，21:15 结束</span></div>
+  <div class="stat"><b>全程公共交通</b><span>地铁 + 缆车 + 单轨列车</span></div>
+  <div class="stat"><b>户外步行约 25 分钟</b><span>只有傍晚海边散步那一段</span></div>
+  <div class="stat"><b>S$55–90 / 人</b><span>交通、缆车和两顿饭</span></div>
 </div>
-
 <div class="sunset">
-  <b>🌅 日落时间：</b>11 月底新加坡大约 <b>18:55–19:00</b> 日落（12 月大约 19:00–19:10）。<b>18:20 以后</b>阳光变成金色，日落后到 <b>19:20 左右</b>天还会是粉紫色。缆车就排在这段时间坐。
+  <b>🌅 日落时间：</b>11 月底新加坡约 <b>18:55–19:00</b> 日落（12 月约 19:00–19:10）。<b>18:20 起</b>是金色时段，日落后到 <b>19:20 左右</b>天边还有晚霞。缆车安排在 18:15–19:00 之间坐。
 </div>
 
 <!-- ============ 路线图 ============ -->
-<h2>一、路线怎么走（为什么不会绕路）</h2>
+<h2>一、路线图</h2>
 <div class="card">
-  <p>你记得没错：缆车花芭山线的三个站从北到南是 <b>Mount Faber（山顶）→ HarbourFront（中间，就在 VivoCity 旁边）→ Sentosa</b>。</p>
-  <p>所以如果<b>从 HarbourFront 上车先上山</b>，等于先往北坐到山顶，再原路坐回 HarbourFront，然后才去圣淘沙，<b>中间那一段要坐两次</b>。而且 Sky Pass 允不允许这样坐，各网站说法不一样。</p>
-  <p><b>这一版直接打车到山顶</b>，从最北边的站上车，一路往南坐到圣淘沙，经过 HarbourFront 不用下车。玩完圣淘沙，再坐单轨列车回到中间的 VivoCity，那里就是地铁站，正好回家。</p>
-
-  <svg class="map" viewBox="0 0 360 400" role="img" aria-label="路线示意图：花芭山顶往南经 HarbourFront 到圣淘沙，再往西到 Siloso Point，沿海滩走到 Beach Station，坐单轨列车回 VivoCity">
-    <!-- sea -->
-    <rect x="0" y="178" width="360" height="44" fill="var(--sea)"/>
-    <text x="245" y="205" text-anchor="middle" class="sm">海峡</text>
-    <rect x="0" y="222" width="360" height="178" fill="var(--sea)" opacity=".55"/>
-    <path d="M20 250 Q40 225 120 232 L300 228 Q345 240 330 300 Q300 360 200 362 Q90 362 40 330 Q10 300 20 250Z" fill="var(--land)"/>
-    <rect x="0" y="0" width="360" height="178" fill="var(--land)"/>
-    <text x="12" y="244" class="sm">圣淘沙岛</text>
+  <p>从 VivoCity 出发，最后回到 VivoCity，走一个圈，不走回头路。</p>
+  <svg class="map" viewBox="0 0 360 340" role="img" aria-label="路线示意图：从 HarbourFront 坐缆车往南到圣淘沙，换圣淘沙线往西到 Siloso Point，沿海滩走到 Beach Station，坐单轨列车回 VivoCity">
+    <rect x="0" y="0" width="360" height="130" fill="var(--land)"/>
+    <rect x="0" y="130" width="360" height="45" fill="var(--sea)"/>
+    <rect x="0" y="175" width="360" height="165" fill="var(--sea)" opacity=".55"/>
+    <path d="M20 205 Q40 180 120 187 L300 183 Q345 195 335 255 Q305 315 200 317 Q90 317 40 285 Q10 255 20 205Z" fill="var(--land)"/>
     <text x="12" y="20" class="sm">新加坡本岛</text>
     <text x="350" y="20" text-anchor="end" class="sm">↑ 北</text>
+    <text x="245" y="157" text-anchor="middle" class="sm">海峡</text>
+    <text x="12" y="199" class="sm">圣淘沙岛</text>
 
-    <!-- 1: Mount Faber line -->
-    <line x1="170" y1="52" x2="170" y2="262" stroke="var(--accent)" stroke-width="4"/>
-    <polygon points="162,236 178,236 170,250" fill="var(--accent)"/>
-    <polygon points="162,110 178,110 170,124" fill="var(--accent)"/>
-    <!-- 2: Sentosa line -->
-    <line x1="170" y1="262" x2="62" y2="268" stroke="var(--accent)" stroke-width="4"/>
-    <polygon points="92,259 92,275 78,267" fill="var(--accent)"/>
-    <!-- 3: beach walk -->
-    <path d="M62 268 Q60 320 150 334" fill="none" stroke="var(--warm)" stroke-width="3.5" stroke-dasharray="7 5"/>
-    <polygon points="130,324 136,340 148,333" fill="var(--warm)"/>
-    <!-- 4: Sentosa Express -->
-    <path d="M158 334 Q320 334 320 262 L320 168" fill="none" stroke="var(--rail)" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
-    <polygon points="312,184 328,184 320,170" fill="var(--rail)"/>
+    <!-- cable car: HarbourFront -> Sentosa -->
+    <line x1="170" y1="70" x2="170" y2="215" stroke="var(--accent)" stroke-width="4"/>
+    <polygon points="162,146 178,146 170,160" fill="var(--accent)"/>
+    <!-- Sentosa Line -->
+    <line x1="170" y1="215" x2="62" y2="222" stroke="var(--accent)" stroke-width="4"/>
+    <polygon points="92,212 92,228 78,220" fill="var(--accent)"/>
+    <!-- beach walk -->
+    <path d="M62 222 Q60 275 150 290" fill="none" stroke="var(--warm)" stroke-width="3.5" stroke-dasharray="7 5"/>
+    <polygon points="130,280 136,296 148,289" fill="var(--warm)"/>
+    <!-- Sentosa Express -->
+    <path d="M158 290 Q320 290 320 215 L320 90" fill="none" stroke="var(--rail)" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
+    <polygon points="312,106 328,106 320,92" fill="var(--rail)"/>
 
-    <!-- sun -->
-    <circle cx="22" cy="300" r="10" fill="var(--warm)" opacity=".85"/>
-    <text x="22" y="322" text-anchor="middle" class="sm">日落</text>
+    <circle cx="22" cy="255" r="10" fill="var(--warm)" opacity=".85"/>
+    <text x="22" y="277" text-anchor="middle" class="sm">日落</text>
 
-    <!-- stations -->
-    <circle cx="170" cy="52" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
-    <text x="184" y="42" class="lbl">① 花芭山顶</text>
-    <text x="184" y="58" class="sm">Mount Faber Peak</text>
-    <text x="184" y="74" class="sm">打车到这里上缆车</text>
+    <circle cx="170" cy="70" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
+    <text x="156" y="66" text-anchor="end" class="lbl">① HarbourFront</text>
+    <text x="156" y="82" text-anchor="end" class="sm">缆车站，从这里上车</text>
+    <rect x="236" y="56" width="100" height="30" rx="6" fill="var(--card)" stroke="var(--rail)" stroke-width="2"/>
+    <text x="286" y="76" text-anchor="middle" class="lbl">④ VivoCity</text>
+    <text x="286" y="46" text-anchor="middle" class="sm">起点 · 晚饭 · 地铁</text>
 
-    <circle cx="170" cy="150" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
-    <text x="156" y="146" text-anchor="end" class="lbl">HarbourFront</text>
-    <text x="156" y="162" text-anchor="end" class="sm">缆车经过，不下车</text>
-    <rect x="240" y="136" width="96" height="30" rx="6" fill="var(--card)" stroke="var(--rail)" stroke-width="2"/>
-    <text x="288" y="156" text-anchor="middle" class="lbl">④ VivoCity</text>
-    <text x="288" y="128" text-anchor="middle" class="sm">晚饭 · 地铁回家</text>
+    <circle cx="170" cy="215" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
+    <text x="184" y="211" class="lbl">② Sentosa 缆车站</text>
+    <text x="184" y="227" class="sm">换圣淘沙线</text>
 
-    <circle cx="170" cy="262" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
-    <text x="184" y="258" class="lbl">② Sentosa 缆车站</text>
-    <text x="184" y="274" class="sm">换圣淘沙线</text>
+    <circle cx="62" cy="222" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
+    <text x="50" y="246" class="lbl">③ Siloso Point</text>
 
-    <circle cx="62" cy="268" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
-    <text x="50" y="292" class="lbl">③ Siloso Point</text>
-
-    <circle cx="150" cy="334" r="8" fill="var(--card)" stroke="var(--rail)" stroke-width="3"/>
-    <text x="150" y="358" text-anchor="middle" class="lbl">Beach Station</text>
-    <text x="150" y="374" text-anchor="middle" class="sm">坐单轨列车回去</text>
-    <text x="70" y="318" class="sm" transform="rotate(28 70 318)">海边散步</text>
+    <circle cx="150" cy="290" r="8" fill="var(--card)" stroke="var(--rail)" stroke-width="3"/>
+    <text x="150" y="314" text-anchor="middle" class="lbl">Beach Station</text>
+    <text x="150" y="330" text-anchor="middle" class="sm">单轨列车站</text>
+    <text x="70" y="272" class="sm" transform="rotate(28 70 272)">海边散步</text>
   </svg>
   <div class="legend">
     <span><i style="border-color:var(--accent)"></i>缆车</span>
@@ -189,200 +170,192 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid va
 </div>
 
 <!-- ============ 集合 ============ -->
-<h2>二、几点在哪见面</h2>
+<h2>二、集合与去程</h2>
 <div class="card">
-  <h3>16:40 在 Clementi 地铁站闸机外面见，然后一起打车</h3>
+  <h3>16:45 Clementi 地铁站（EW23），站台汇合</h3>
   <div class="scroll">
   <table class="tbl">
-    <tr><th>谁</th><th>怎么走</th><th>几点出门</th></tr>
-    <tr><td>住 649814<br><small>(Parc Vista, 458 Corporation Rd)</small></td>
-        <td>走到 <b>Lakeside 站（EW26）</b>，坐东西线（绿线）往 <b>Pasir Ris</b> 方向，3 站到 Clementi，约 7 分钟</td>
-        <td class="num"><b>16:20</b></td></tr>
-    <tr><td>住 120333<br><small>(Clementi Ave 2)</small></td>
-        <td>走路到 <b>Clementi 站</b>，大约 5–10 分钟</td>
-        <td class="num"><b>16:30</b></td></tr>
+    <tr><th>出发地</th><th>路线</th><th>出门时间</th></tr>
+    <tr><td>649814<br><small>Parc Vista, 458 Corporation Rd</small></td>
+        <td>步行到 <b>Lakeside 站（EW26）</b>，东西线（绿线）往 <b>Pasir Ris</b> 方向，3 站到 Clementi，约 7 分钟</td>
+        <td class="num"><b>16:25</b></td></tr>
+    <tr><td>120333<br><small>Clementi Ave 2</small></td>
+        <td>步行到 <b>Clementi 站</b>，约 5–10 分钟</td>
+        <td class="num"><b>16:35</b></td></tr>
   </table>
   </div>
+  <p><b>汇合方式：</b>从 Lakeside 上车的人发消息告知车厢号；在 Clementi 上车的人进闸后，到<b>往 Pasir Ris 方向的站台</b>上同一节车厢，两人都不用下车。</p>
+  <div class="route">
+    <span class="st">Clementi EW23</span><span class="ar">→ 2 站 →</span>
+    <span class="st">Buona Vista 换乘</span><span class="ar">→ 环线（黄线），下一站为 one-north 的方向，7 站 →</span>
+    <span class="st">HarbourFront CC29</span>
+  </div>
   <ul class="clean">
-    <li><b>打车：</b>16:40 用 Grab（或其他打车 App）叫车，目的地填 <b>Mount Faber Peak</b>（109 Mount Faber Road），车可以直接开到山顶缆车站门口。约 20 分钟，一辆车约 <b>S$15–25</b>（看时段加价），两人平分。</li>
-    <li><b>为什么打车：</b>花芭山顶不通地铁，走上去是一段很陡的山路。打车最省力，而且两个人分摊下来，比地铁贵不了多少。</li>
-    <li>住 Corporation Rd 的人到 Clementi 之前发个消息，另一个人先在 App 里叫车，省得在路边等。</li>
+    <li>全程约 30–35 分钟，每人车费约 S$1.5–2（刷卡或 SimplyGo）。</li>
+    <li>环线现已连成环，站台显示的终点站可能是 Marina Bay，以“下一站 one-north”为准。</li>
+    <li>HarbourFront 站出闸后跟随 VivoCity 指示牌，直接进入商场 B2，不经过室外。</li>
   </ul>
-  <div class="tip"><b>万一迟到：</b>17:00 前出发都来得及。17:15 以后再走，山顶就只能待 30 分钟左右，但 18:15 的缆车一定要赶上。</div>
 </div>
 
 <!-- ============ 时间表 ============ -->
 <h2>三、行程时间表</h2>
 <div class="card">
 <ul class="tl">
-  <li><span class="time">16:40</span><span class="what"><b>Clementi 站集合，打车上山</b><small>约 20 分钟，车上有空调</small></span></li>
-  <li class="hi"><span class="time">17:00</span><span class="what"><b>花芭山顶（Mount Faber Peak）</b><small>先在缆车站<b>问一下缆车在不在开，再买 Sky Pass</b>（或者用网上买好的电子票）。然后在观景台看港口和圣淘沙，看幸福钟（Bell of Happiness）。在山顶的咖啡厅/餐厅坐一下，喝东西、吃点小吃垫肚子。这里有遮阳，也有空调座位。</small></span></li>
-  <li class="sun"><span class="time">18:15</span><span class="what"><b>🌅 日落缆车第一段：山顶 → 圣淘沙（一路往南）</b> <span class="tag t-pay">Sky Pass</span><small>阳光是金色的，从高处看港口、货轮和圣淘沙。<b>中途在 HarbourFront 停一下，不要下车</b>，继续坐到终点 Sentosa 站。约 15–20 分钟。周末傍晚人多，18:15 前就去排队。</small></span></li>
-  <li class="sun"><span class="time">18:40</span><span class="what"><b>🌅 日落缆车第二段：圣淘沙线往西，到 Siloso Point</b> <span class="tag t-pay">Sky Pass 已含</span><small>下车后跟着“Sentosa Line”的指示牌走几分钟，就到圣淘沙线的车站。这条线往西开，<b>太阳就在前方的海面上落下去</b>，是今天最好看的一段。约 10–15 分钟。</small></span></li>
-  <li><span class="time">19:00</span><span class="what"><b>Siloso Point：看日落最后那一下</b> <span class="tag t-free">免费</span><small>可选：缆车站旁边就是 Fort Siloso 空中步道，<b>坐电梯</b>上去（不用爬楼梯），在 11 层楼高的地方看海上的晚霞，5–10 分钟就下来。</small></span></li>
-  <li class="sun"><span class="time">19:10</span><span class="what"><b>🌊 沿 Siloso 海滩散步到 Beach Station</b> <span class="tag t-free">免费</span><small>今天唯一一段在户外走的路：天刚黑、海风凉、天边还有晚霞。沿海边步道往东走，约 20 分钟，<b>终点就是单轨列车站</b>，不用回头。走累了路边有很多海滩酒吧，可以坐下喝一杯。</small></span></li>
-  <li><span class="time">19:35</span><span class="what"><b>Beach Station 坐 Sentosa Express 回 VivoCity</b> <span class="tag t-free">离岛免费</span><small>约 10 分钟，在 VivoCity 站下车，就在商场 3 楼。</small></span></li>
-  <li class="hi"><span class="time">19:50</span><span class="what"><b>VivoCity 吃晚饭 + 逛街</b> <span class="tag t-in">室内</span><small>选择最多，有空调，不用担心下雨。吃完可以去<b>顶楼的 Sky Park</b>（免费），晚上能看到对面圣淘沙的灯光。商场 22:00 关门。</small></span></li>
-  <li><span class="time">21:15</span><span class="what"><b>HarbourFront 坐地铁回家</b><small>VivoCity B2 直通地铁站。坐环线（黄线），认准下一站是 Telok Blangah 的车，到 Buona Vista 换东西线。住 Clementi 的人约 21:50 到家，住 Corporation Rd 的人在 Lakeside 下车，约 22:05 到家。</small></span></li>
+  <li><span class="time">16:45</span><span class="what"><b>Clementi 站汇合，乘地铁前往 HarbourFront</b><small>Buona Vista 换乘环线</small></span></li>
+  <li class="hi"><span class="time">17:20</span><span class="what"><b>VivoCity：下午茶、休息</b> <span class="tag t-in">室内</span><small>吃点小食垫肚子（晚饭在 19:50），上洗手间，B2 FairPrice 买水。</small></span></li>
+  <li><span class="time">17:55</span><span class="what"><b>步行至缆车站</b> <span class="tag t-in">室内</span><small>VivoCity → HarbourFront Centre → HarbourFront Tower 2，室内通道约 8–10 分钟。1 楼售票处买 Sky Pass，坐电梯到 15 楼上车。</small></span></li>
+  <li class="sun"><span class="time">18:15</span><span class="what"><b>🌅 缆车（Mount Faber Line）：HarbourFront → Sentosa</b> <span class="tag t-pay">Sky Pass</span><small>往南跨过海峡，俯瞰港口、货轮和圣淘沙，约 10 分钟。日落方向在<b>右手边</b>。</small></span></li>
+  <li class="sun"><span class="time">18:35</span><span class="what"><b>🌅 缆车（Sentosa Line）：Sentosa → Siloso Point</b> <span class="tag t-pay">Sky Pass 已含</span><small>下车后按“Sentosa Line”指示牌步行几分钟换乘。这段往西，<b>正前方就是海上日落</b>，约 10–15 分钟。</small></span></li>
+  <li><span class="time">18:55</span><span class="what"><b>Siloso Point：看日落</b> <span class="tag t-free">免费</span><small>可选：缆车站旁的 Fort Siloso 空中步道，<b>乘电梯</b>上到 11 层楼高度看海上晚霞，停留 5–10 分钟。</small></span></li>
+  <li class="sun"><span class="time">19:10</span><span class="what"><b>🌊 Siloso 海滩散步至 Beach Station</b> <span class="tag t-free">免费</span><small>沿海边步道往东约 20 分钟，天色渐暗、海风凉爽。沿途有海滩酒吧可以坐下休息。终点即单轨列车站。</small></span></li>
+  <li><span class="time">19:35</span><span class="what"><b>Sentosa Express：Beach Station → VivoCity</b> <span class="tag t-free">离岛免费</span><small>约 10 分钟，到达 VivoCity 3 楼。</small></span></li>
+  <li class="hi"><span class="time">19:50</span><span class="what"><b>VivoCity：晚饭、逛街</b> <span class="tag t-in">室内</span><small>饭后可上 3 楼屋顶 Sky Park（免费），看对岸圣淘沙夜景。商场 22:00 关门。</small></span></li>
+  <li><span class="time">21:15</span><span class="what"><b>HarbourFront 乘地铁回家</b><small>环线往下一站为 Telok Blangah 的方向，Buona Vista 换东西线。Clementi 约 21:50 到家；Lakeside 下车约 22:05 到家。</small></span></li>
 </ul>
 </div>
-<div class="tip"><b>想看 Wings of Time 灯光秀：</b>19:30 改在 Siloso 海滩边吃晚饭（Coastes，就在去 Beach Station 的路上），20:40 看灯光秀（灯光秀在 Beach Station 旁边），21:05 坐单轨列车回 VivoCity，直接坐地铁回家，大约 22:15 到家。</div>
 
-<!-- ============ 缆车 ============ -->
-<h2>四、缆车怎么坐</h2>
+<!-- ============ 交通与票务 ============ -->
+<h2>四、交通与票务</h2>
 <div class="card">
   <div class="scroll">
   <table class="tbl">
-    <tr><th>线路</th><th>站点（从北到南 / 从东到西）</th><th>这次怎么坐</th></tr>
-    <tr><td><b>Mount Faber Line</b><br><small>花芭山线</small></td><td>Mount Faber ⇄ HarbourFront ⇄ Sentosa</td><td>18:15 从山顶上车，一直坐到 Sentosa（单程）</td></tr>
-    <tr><td><b>Sentosa Line</b><br><small>圣淘沙线</small></td><td>Sentosa（Imbiah）⇄ Siloso Point</td><td>18:40 往西坐到 Siloso Point（单程）</td></tr>
+    <tr><th>交通</th><th>区间</th><th>费用</th><th>运营时间</th></tr>
+    <tr><td><b>地铁</b></td><td>往返 Clementi / Lakeside ⇄ HarbourFront</td><td class="num">约 S$3–4</td><td>末班车约 23:00 后</td></tr>
+    <tr><td><b>缆车 Mount Faber Line</b></td><td>HarbourFront → Sentosa</td><td rowspan="2">Sky Pass 往返<br>成人约 <b>S$35</b></td><td rowspan="2">约 8:45–22:00<br>最后上车 21:30</td></tr>
+    <tr><td><b>缆车 Sentosa Line</b></td><td>Sentosa → Siloso Point</td></tr>
+    <tr><td><b>Sentosa Express 单轨列车</b></td><td>Beach Station → VivoCity</td><td class="num">离岛免费</td><td>约 7:00–24:00</td></tr>
   </table>
   </div>
   <ul class="clean">
-    <li><b>票：</b>买 <b>Sky Pass</b>，成人约 <b>S$35</b>，两条线当天都能坐。新加坡居民和学生在官网（Mount Faber Leisure）常有优惠，买之前看一下。</li>
-    <li><b>Sky Pass 是往返票，我们只坐了去程。</b>回程可以不用，也可以用来坐缆车看夜景回 HarbourFront，见“备选方案 C”。缆车站一般也卖单程票，到时可以问一下单程票加圣淘沙线会不会更便宜。</li>
-    <li><b>营业时间：</b>每天约 8:45–22:00，<b>最后上车 21:30</b>。</li>
-    <li><b>坐哪边看日落：</b>太阳在西南方落下。花芭山线往南坐的时候看<b>右手边</b>；圣淘沙线往 Siloso Point 坐的时候看<b>前方和左前方</b>。</li>
+    <li><b>Sky Pass：</b>当天有效，含两条缆车线。新加坡居民和学生在官网（Mount Faber Leisure）常有优惠价。</li>
+    <li><b>Sky Pass 的回程</b>可以不用，也可以用来坐夜景缆车回 HarbourFront，见“备选方案 B”。</li>
+    <li><b>上岛费：</b>坐缆车上岛，不需另付单轨列车上岛费（约 S$4）；岛上和离岛乘单轨列车均免费。</li>
+    <li><b>购票：</b>建议到现场确认缆车正常运行后再买；如需提前网购，选择不限日期（open-dated）的票。</li>
   </ul>
 </div>
 
-<!-- ============ 吃饭 ============ -->
-<h2>五、吃什么、在哪吃</h2>
+<!-- ============ 餐饮 ============ -->
+<h2>五、餐饮</h2>
 <div class="card">
-  <h3>垫肚子：花芭山顶（17:00）</h3>
-  <p>山顶有咖啡厅和餐厅（Arbora、Dusk 等），喝杯东西、吃个小蛋糕，每人约 <b>S$8–15</b>。别吃太饱，晚饭在 VivoCity 吃。</p>
+  <h3>下午茶：VivoCity（17:20）</h3>
+  <p>美食广场 Food Republic 的 kaya 吐司、甜品、饮料，或商场内咖啡厅，每人约 <b>S$6–12</b>。少量即可。</p>
 
   <h3>晚饭：VivoCity（19:50）</h3>
   <div class="scroll">
   <table class="tbl">
-    <tr><th>想吃</th><th>去哪</th><th>每人约</th></tr>
-    <tr><td>便宜、快、本地菜</td><td>美食广场 <b>Food Republic</b>：鸡饭、叻沙、炒粿条、烧腊</td><td class="num">S$8–15</td></tr>
-    <tr><td>坐下慢慢吃</td><td><b>鼎泰丰</b>（小笼包）、<b>海底捞</b>（火锅）等连锁餐厅</td><td class="num">S$25–45</td></tr>
-    <tr><td>吃完想吃甜品</td><td>商场里的甜品店、奶茶店都很多</td><td class="num">S$5–10</td></tr>
+    <tr><th>类型</th><th>推荐</th><th>每人约</th></tr>
+    <tr><td>本地菜，快捷实惠</td><td>美食广场 <b>Food Republic</b>：鸡饭、叻沙、炒粿条、烧腊</td><td class="num">S$8–15</td></tr>
+    <tr><td>正餐</td><td><b>鼎泰丰</b>（小笼包、炒饭）、<b>海底捞</b>（火锅）等连锁餐厅</td><td class="num">S$25–45</td></tr>
+    <tr><td>饭后甜品</td><td>商场内甜品店、奶茶店</td><td class="num">S$5–10</td></tr>
   </table>
   </div>
-  <p><small>19:50 是晚饭高峰，想吃鼎泰丰或海底捞的话，可以在坐单轨列车时先用 App 取号或排队。餐厅一般 21:30 左右最后点单。</small></p>
+  <p><small>19:30–20:30 为晚饭高峰。热门餐厅可在单轨列车上用 App 提前取号。餐厅一般 21:30 左右最后点单。</small></p>
 
-  <h3>如果想在海边吃</h3>
-  <p><b>Coastes</b>（Siloso 海滩，西餐、汉堡、意面，每人约 S$35–55）就在散步路线上。坐在沙滩边吃完再回 VivoCity 也行，周末记得订位。</p>
+  <h3>可选：在海边吃晚饭</h3>
+  <p><b>Coastes</b>（Siloso 海滩，西餐、汉堡、意面，每人约 S$35–55），位于散步路线上，靠近 Beach Station。周末建议订位。</p>
 </div>
 
 <!-- ============ 预算 ============ -->
-<h2>六、每人大概花多少</h2>
+<h2>六、费用预算（每人）</h2>
 <div class="scroll">
 <table class="tbl">
-  <tr><th>项目</th><th>简单版</th><th>舒服版</th><th>说明</th></tr>
-  <tr><td>地铁（去 Clementi + 回家）</td><td class="num">S$3</td><td class="num">S$3</td><td>刷卡</td></tr>
-  <tr><td>打车上山（两人平分）</td><td class="num">S$9</td><td class="num">S$12</td><td>一辆车约 S$15–25</td></tr>
-  <tr><td>缆车 Sky Pass</td><td class="num">S$35</td><td class="num">S$35</td><td>居民/学生可能更便宜</td></tr>
-  <tr><td>山顶饮料小吃</td><td class="num">S$8</td><td class="num">S$15</td><td></td></tr>
+  <tr><th>项目</th><th>经济</th><th>舒适</th><th>说明</th></tr>
+  <tr><td>地铁往返</td><td class="num">S$3</td><td class="num">S$4</td><td>刷卡</td></tr>
+  <tr><td>缆车 Sky Pass</td><td class="num">S$35</td><td class="num">S$35</td><td>居民/学生价可能更低</td></tr>
+  <tr><td>下午茶</td><td class="num">S$6</td><td class="num">S$12</td><td>VivoCity</td></tr>
   <tr><td>晚饭</td><td class="num">S$12</td><td class="num">S$40</td><td>美食广场 / 餐厅</td></tr>
-  <tr><td>单轨列车回 VivoCity</td><td class="num">S$0</td><td class="num">S$0</td><td>离开圣淘沙免费</td></tr>
-  <tr><th>合计</th><th class="num">约 S$67</th><th class="num">约 S$105</th><th></th></tr>
+  <tr><td>单轨列车</td><td class="num">S$0</td><td class="num">S$0</td><td>离岛免费</td></tr>
+  <tr><th>合计</th><th class="num">约 S$56</th><th class="num">约 S$91</th><th></th></tr>
 </table>
 </div>
-<p><small>加看 Wings of Time 每人再加约 S$19–25。坐缆车上岛，就不用付单轨列车的上岛费（约 S$4）。</small></p>
+<p><small>加看 Wings of Time 灯光秀，每人另加约 S$19–25。</small></p>
 
-<!-- ============ 关门时间 ============ -->
-<h2>七、开放时间对照表</h2>
+<!-- ============ 开放时间 ============ -->
+<h2>七、开放时间对照</h2>
 <div class="scroll">
 <table class="tbl">
-  <tr><th>地方</th><th>开放时间</th><th>我们几点到</th><th>余量</th></tr>
-  <tr><td>缆车（两条线）</td><td class="num">8:45–22:00<br><small>最后上车 21:30</small></td><td class="num">18:15–19:00</td><td>✅ 充足</td></tr>
-  <tr><td>花芭山顶餐厅/咖啡厅</td><td>一般营业到晚上</td><td class="num">17:00–18:15</td><td>✅ 以当天为准</td></tr>
-  <tr><td>Fort Siloso 空中步道</td><td>白天到晚上</td><td class="num">19:00（可选）</td><td>✅ 以官网为准</td></tr>
-  <tr><td>Sentosa Express 单轨</td><td class="num">约 7:00–24:00</td><td class="num">19:35</td><td>✅ 充足</td></tr>
-  <tr><td>VivoCity</td><td class="num">10:00–22:00<br><small>餐厅最后点单约 21:30</small></td><td class="num">19:50–21:15</td><td>✅ 够吃一顿饭再逛一会</td></tr>
+  <tr><th>地点 / 交通</th><th>开放时间</th><th>行程中的时间</th><th>余量</th></tr>
+  <tr><td>VivoCity</td><td class="num">10:00–22:00<br><small>餐厅最后点单约 21:30</small></td><td class="num">17:20–17:55<br>19:50–21:15</td><td>✅ 充足</td></tr>
+  <tr><td>缆车（两条线）</td><td class="num">8:45–22:00<br><small>最后上车 21:30</small></td><td class="num">18:15–18:55</td><td>✅ 充足</td></tr>
+  <tr><td>Fort Siloso 空中步道</td><td>白天至晚上</td><td class="num">18:55（可选）</td><td>✅ 以官网为准</td></tr>
+  <tr><td>Siloso 海滩</td><td>全天</td><td class="num">19:10–19:30</td><td>✅</td></tr>
+  <tr><td>Sentosa Express</td><td class="num">约 7:00–24:00</td><td class="num">19:35</td><td>✅ 充足</td></tr>
   <tr><td>Wings of Time（可选）</td><td class="num">19:40 / 20:40</td><td class="num">20:40</td><td>✅</td></tr>
-  <tr><td>地铁末班车</td><td class="num">约 23:00 以后</td><td class="num">21:15</td><td>✅ 充足</td></tr>
+  <tr><td>地铁末班车</td><td class="num">约 23:00 后</td><td class="num">21:15</td><td>✅ 充足</td></tr>
 </table>
 </div>
 
 <!-- ============ 运营状态 ============ -->
-<h2>八、要坐的东西都开着吗？</h2>
-<p>停运一般有两种原因：一种是<b>年度维护</b>，会提前很久公布，可以避开；另一种是<b>雷雨临时暂停</b>，只能当天看。下表是我在 2026 年 11 月 27 日查到的情况。</p>
+<h2>八、运营状态与出发前确认</h2>
+<p>停运分两种：<b>年度维护</b>会提前公布，可以避开；<b>雷雨临时暂停</b>只能当天确认。以下为截至 2026 年 11 月下旬的公开信息。</p>
 <div class="scroll">
 <table class="tbl">
-  <tr><th>要坐/要去的</th><th>2026 年维护停运</th><th>11–12 月有没有停运公告</th><th>万一停了怎么办</th></tr>
-  <tr><td><b>缆车 Mount Faber Line</b></td><td>9 月 2–9 日，<b>已经结束</b></td><td>✅ 没查到。缆车上的宝可梦活动办到 2027 年 1 月 21 日，说明年底照常开</td><td>雷雨暂停：在山顶室内等，一般 30–60 分钟恢复。迟迟不恢复就从山顶打车到 VivoCity（约 10 分钟），再坐单轨列车上岛（约 S$4）</td></tr>
-  <tr><td><b>缆车 Sentosa Line</b></td><td>9 月 11–18 日，<b>已经结束</b></td><td>✅ 没查到</td><td>坐免费的单轨列车到 Beach Station，直接在海滩那一头看日落、散步</td></tr>
-  <tr><td><b>Sentosa Express 单轨列车</b></td><td>没查到</td><td>✅ 没查到；10 月下旬还有列车正常运行的记录</td><td>走 Sentosa Boardwalk 回 VivoCity，免费，有顶棚和自动步道，约 15 分钟</td></tr>
-  <tr><td><b>地铁 东西线 + 环线</b></td><td>环线上半年有过周末提早收车，<b>已经结束</b></td><td>✅ 没查到</td><td>回家时环线有问题，就改坐东北线（紫线）到 Outram Park，换东西线</td></tr>
-  <tr><td><b>Wings of Time 灯光秀</b>（可选）</td><td>⚠️ 网上说每年 <b>11 月</b>有约 2 周维护（往年是 11 月上中旬），2026 年的日期没查到</td><td>⚠️ 不确定</td><td>本来就是可选项目，不看也不影响主行程</td></tr>
+  <tr><th>项目</th><th>2026 年维护停运</th><th>11–12 月停运公告</th><th>停运时的替代方式</th></tr>
+  <tr><td><b>缆车 Mount Faber Line</b></td><td>9 月 2–9 日，已结束</td><td>✅ 暂无；缆车上的宝可梦主题活动持续到 2027 年 1 月 21 日</td><td>从 VivoCity 3 楼乘 Sentosa Express 上岛（约 S$4），在 Beach Station 附近看日落</td></tr>
+  <tr><td><b>缆车 Sentosa Line</b></td><td>9 月 11–18 日，已结束</td><td>✅ 暂无</td><td>乘 Sentosa Express 到 Beach Station，在海滩东段看日落、散步</td></tr>
+  <tr><td><b>Sentosa Express</b></td><td>暂无记录</td><td>✅ 暂无；10 月下旬仍有列车正常运行记录</td><td>步行 Sentosa Boardwalk 回 VivoCity，免费，有顶棚和自动步道，约 15 分钟</td></tr>
+  <tr><td><b>地铁 东西线、环线</b></td><td>环线上半年有过周末提早收车，已结束</td><td>✅ 暂无</td><td>东北线（紫线）HarbourFront ⇄ Outram Park，换乘东西线</td></tr>
+  <tr><td><b>Wings of Time</b>（可选）</td><td>⚠️ 每年 11 月约有 2 周维护，往年在 11 月上中旬，2026 年日期未公布</td><td>⚠️ 未确定</td><td>可选项目，不影响主行程</td></tr>
 </table>
 </div>
-<div class="note"><b>这张表只能保证“没有已知的计划停运”。</b>我这里打不开缆车运营方的官网，上面的维护日期来自转载官方公告的旅游网站和售票平台。<b>雷雨暂停没办法提前知道</b>，所以要按下面的时间点再确认一次。</div>
+<div class="note">维护信息来自转载官方公告的旅游网站和售票平台，<b>只能说明没有已知的计划停运</b>。雷雨期间缆车会暂停，需当天确认。</div>
 
-<h3>按这几个时间点确认</h3>
-<div class="card">
+<h3>确认时间点</h3>
 <div class="scroll">
 <table class="tbl">
-  <tr><th>什么时候</th><th>查什么</th><th>在哪查</th></tr>
-  <tr><td class="num"><b>出发前 1–2 天</b></td><td>缆车有没有临时维护公告</td><td>mountfaberleisure.com、Mount Faber Leisure 的 Facebook/Instagram</td></tr>
-  <tr><td class="num"><b>当天 15:30</b></td><td>傍晚有没有雷雨</td><td>myENV App（NEA 官方，有雨云雷达和闪电警报）</td></tr>
-  <tr><td class="num"><b>出门前 16:15</b></td><td>东西线有没有故障</td><td>SMRT 的 X/Telegram、LTA MyTransport App</td></tr>
-  <tr><td class="num"><b>17:00 到山顶</b></td><td>缆车现在开不开，再买票</td><td>直接问缆车站工作人员</td></tr>
+  <tr><th>时间</th><th>确认内容</th><th>渠道</th></tr>
+  <tr><td class="num"><b>出发前 1–2 天</b></td><td>缆车临时维护公告</td><td>mountfaberleisure.com；Mount Faber Leisure 的 Facebook / Instagram</td></tr>
+  <tr><td class="num"><b>当天 15:30</b></td><td>傍晚是否有雷雨</td><td>myENV App（NEA 官方，含雨云雷达、闪电警报）</td></tr>
+  <tr><td class="num"><b>出门前 16:15</b></td><td>东西线、环线是否正常</td><td>SMRT X / Telegram；LTA MyTransport App</td></tr>
+  <tr><td class="num"><b>17:55 买票前</b></td><td>缆车是否运行</td><td>HarbourFront Tower 2 售票处</td></tr>
 </table>
 </div>
-</div>
-<div class="tip"><b>买票建议：</b>Sky Pass 最好到了山顶、确认缆车在开再买。如果想提前在网上买，选<b>不限日期（open-dated）</b>的票，碰到雷雨不能坐就改天再用。</div>
 
 <!-- ============ 备选方案 ============ -->
 <h2>九、备选方案</h2>
-<div class="cmp">
-  <div class="card">
-    <h3>🚇 方案 B：不想打车，全程坐地铁</h3>
-    <p>16:30 Clementi 集合 → 地铁到 HarbourFront（Buona Vista 换环线，认准下一站是 one-north 的车）→ VivoCity 逛一会儿 → <b>18:20 从 HarbourFront 坐缆车直接去圣淘沙</b>（往南，不上山）→ 18:40 圣淘沙线往西看日落 → 后面和主方案一样。</p>
-    <p class="good">✔ 不用打车，也不走回头路</p>
-    <p class="bad">✘ 去不了花芭山顶，只在缆车上看看</p>
-  </div>
-  <div class="card">
-    <h3>🔁 方案 B2：坐地铁，还想上花芭山顶</h3>
-    <p>从 HarbourFront 坐缆车先往北上山顶，再坐回来经过 HarbourFront 去圣淘沙。</p>
-    <p class="bad">✘ HarbourFront ↔ 山顶这一段要坐两次（多花约 15 分钟）</p>
-    <p class="bad">✘ Sky Pass 能不能这样坐，各网站说法不一，<b>买票时要先问清楚</b>：“我想从 HarbourFront 先上山，再一路坐到 Sentosa，这张票可以吗？”</p>
-  </div>
-</div>
 <div class="card">
-  <h3>🌧 方案 A：下雨天 / 天很阴</h3>
-  <p>16:00 前用 myENV 看雷达。如果傍晚有雷雨，缆车会停，也看不到日落：直接坐地铁去 VivoCity，逛街吃饭，再坐单轨列车（约 S$4）去 Resorts World 逛一圈，全程室内。缆车票还没买的话就先别买，改天再来看日落。</p>
+  <h3>🌧 方案 A：雷雨 / 阴天</h3>
+  <p>缆车停运或看不到日落时：VivoCity 逛街、吃饭；可乘 Sentosa Express（约 S$4）到 Resorts World，逛商场、在 Malaysian Food Street 吃马来西亚小吃（每人约 S$10–20），全程室内。缆车票不提前买，留到天气好的日子。</p>
 
-  <h3>🌃 方案 C：用 Sky Pass 回程坐缆车看夜景</h3>
-  <p>海边散步到 Beach Station 后，坐单轨列车到 <b>Imbiah 站</b>（免费，1 站），走几分钟到 Sentosa 缆车站，<b>用 Sky Pass 的回程坐缆车回 HarbourFront</b>，看港口夜景。下车就是 VivoCity，接着吃晚饭。<b>21:30 前要上车</b>。这样 Sky Pass 刚好用满，路线也一样不走回头路。</p>
+  <h3>🌃 方案 B：坐缆车看夜景回 VivoCity</h3>
+  <p>海边散步到 Beach Station 后，乘 Sentosa Express 到 <b>Imbiah 站</b>（免费，1 站），步行几分钟到 Sentosa 缆车站，<b>用 Sky Pass 回程坐缆车回 HarbourFront</b>，看港口夜景，下车即 VivoCity。<b>需在 21:30 前上车。</b>Sky Pass 往返都用上，路线同样不走回头路。</p>
+
+  <h3>🎆 方案 C：加看 Wings of Time 灯光秀</h3>
+  <p>19:30 在 Siloso 海滩的 Coastes 吃晚饭 → 20:40 看灯光秀（Beach Station 旁，约 20 分钟，标准票约 S$19–25）→ 21:05 乘 Sentosa Express 回 VivoCity → 地铁回家，约 22:15 到家。<b>购票选 20:40 场次</b>，19:40 场次与日落时段冲突。</p>
 </div>
 
-<!-- ============ 圣淘沙其他 ============ -->
-<h2>十、圣淘沙还有什么（以后可以再来）</h2>
+<!-- ============ 其他景点 ============ -->
+<h2>十、圣淘沙其他景点参考</h2>
 <div class="scroll">
 <table class="tbl">
-  <tr><th>项目</th><th>是什么</th><th>价格</th><th>适合</th></tr>
-  <tr><td><b>Singapore Oceanarium 海洋馆</b> <span class="tag t-in">室内</span></td><td>原来的 S.E.A. 海洋馆，2025 年改造后重开，逛 1.5–2 小时</td><td class="num">约 S$50–55</td><td>下雨天、怕晒</td></tr>
-  <tr><td><b>Skyline Luge 斜坡滑车</b></td><td>从山上滑下来，自己控制速度，不刺激</td><td class="num">约 S$33（3 次）</td><td>周五、六开到 21:00</td></tr>
-  <tr><td><b>SkyHelix</b></td><td>露天旋转观景台，升到 35 米高</td><td class="num">约 S$20</td><td>也可以拿来看日落</td></tr>
-  <tr><td><b>Sensoryscape 灯光步道</b></td><td>连着 Resorts World 和海滩，晚上有灯光</td><td class="num"><span class="tag t-free">免费</span></td><td>约 19:30–21:15 有灯光</td></tr>
-  <tr><td><b>Palawan 吊桥</b></td><td>“亚洲大陆最南端”，在岛的另一边</td><td class="num"><span class="tag t-free">免费</span></td><td>早上或傍晚去</td></tr>
-  <tr><td><b>环球影城 USS</b></td><td>主题乐园，要玩一整天</td><td class="num">约 S$80+</td><td>专门找一天来</td></tr>
+  <tr><th>项目</th><th>简介</th><th>价格（成人）</th><th>备注</th></tr>
+  <tr><td><b>Singapore Oceanarium 海洋馆</b> <span class="tag t-in">室内</span></td><td>原 S.E.A. 海洋馆，2025 年改造后重开，参观约 1.5–2 小时</td><td class="num">约 S$50–55</td><td>约 10:00–19:00，适合雨天</td></tr>
+  <tr><td><b>Skyline Luge 斜坡滑车</b></td><td>无动力滑车，可自行控制速度</td><td class="num">约 S$33（3 次）</td><td>平日约开到 19:30，周五、六到 21:00</td></tr>
+  <tr><td><b>SkyHelix</b></td><td>露天旋转观景台，升至 35 米</td><td class="num">约 S$20</td><td>可看日落</td></tr>
+  <tr><td><b>Sensoryscape</b></td><td>连接 Resorts World 与海滩的花园步道，夜间有灯光</td><td class="num"><span class="tag t-free">免费</span></td><td>灯光约 19:30–21:15</td></tr>
+  <tr><td><b>Mount Faber Peak 花芭山顶</b></td><td>缆车最北站，观景台、餐厅</td><td class="num">Sky Pass 可达</td><td>从 HarbourFront 往北坐缆车</td></tr>
+  <tr><td><b>Palawan 吊桥</b></td><td>“亚洲大陆最南端”</td><td class="num"><span class="tag t-free">免费</span></td><td>位于岛的另一侧，日间无遮阳</td></tr>
+  <tr><td><b>环球影城 USS</b></td><td>主题乐园</td><td class="num">约 S$80+</td><td>需一整天</td></tr>
 </table>
 </div>
 
-<!-- ============ 出发前清单 ============ -->
+<!-- ============ 出发前检查 ============ -->
 <h2>十一、出发前检查</h2>
 <div class="card">
   <ul class="clean check">
-    <li>出发前 1–2 天：查缆车有没有临时维护</li>
-    <li>当天 15:30：用 myENV 看傍晚有没有雷雨，决定走主方案还是下雨方案</li>
-    <li>手机装好 Grab，绑好付款方式</li>
-    <li>出门前：看一眼地铁有没有故障</li>
-    <li>Sky Pass 到山顶再买，或者网上买不限日期的票</li>
-    <li>想吃鼎泰丰/海底捞的话，19:30 左右在 App 上排队</li>
-    <li>手机充满电，带充电宝（拍日落很耗电）</li>
-    <li>折叠伞；晚上海边有蚊子，可以带驱蚊液</li>
+    <li>出发前 1–2 天：查缆车有无临时维护</li>
+    <li>当天 15:30：查看傍晚天气，确定主方案或雨天方案</li>
+    <li>出门前：确认地铁运行正常</li>
+    <li>交通卡 / 银行卡余额充足</li>
+    <li>手机充满电，带充电宝</li>
+    <li>折叠伞；驱蚊液（傍晚海边有蚊子）</li>
+    <li>如选正餐或海边餐厅：提前订位或取号</li>
   </ul>
 </div>
 
 <footer>
-  方案整理于 2026 年 11 月，日落时间按 11 月底推算。价格和开放时间来自 Sentosa 官网、Mount Faber Leisure 官网和几家旅游网站，标了“约”的说明各网站说法不一致，或者有可能变动，出发前请在官网再确认一次。<br>
-  有用的官网：sentosa.com.sg · mountfaberleisure.com · rwsentosa.com · vivocity.com.sg
+  日落时间按 2026 年 11 月底计算。价格与开放时间参考 Sentosa、Mount Faber Leisure、Resorts World Sentosa 官网及主要售票平台，标注“约”的项目可能有变动，出发前请以官网为准。<br>
+  sentosa.com.sg · mountfaberleisure.com · rwsentosa.com · vivocity.com.sg · myENV · SMRT
 </footer>
 
 </div>
