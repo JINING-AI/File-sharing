@@ -8,115 +8,100 @@
 :root{
   --bg:#f7f5f0; --card:#ffffff; --ink:#1f2a2e; --muted:#5d6b70; --line:#e3ded3;
   --accent:#0f7c80; --accent-soft:#e3f2f1; --warm:#c8641e; --warm-soft:#fbeee3;
-  --ok:#2f7d3a; --ok-soft:#e7f4e8; --warn:#a15c00; --warn-soft:#fff3dc;
-  --sun1:#f6c27a; --sun2:#e9805a; --sea:#d7ebf0; --land:#efe9dc; --rail:#6b4fa0;
+  --sea:#d7ebf0; --land:#efe9dc; --rail:#6b4fa0;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#141a1c; --card:#1d2528; --ink:#e7ecec; --muted:#9fb0b3; --line:#2f3a3d;
     --accent:#4fc2c4; --accent-soft:#1d3536; --warm:#f0995a; --warm-soft:#3a2a1e;
-    --ok:#7fcf8a; --ok-soft:#1f3322; --warn:#f2b860; --warn-soft:#3a2f1a;
-    --sun1:#8a5a2a; --sun2:#7a3b2a; --sea:#16303a; --land:#262f2b; --rail:#b39ae6;
+    --sea:#16303a; --land:#262f2b; --rail:#b39ae6;
   }
 }
 :root[data-theme="dark"]{
   --bg:#141a1c; --card:#1d2528; --ink:#e7ecec; --muted:#9fb0b3; --line:#2f3a3d;
   --accent:#4fc2c4; --accent-soft:#1d3536; --warm:#f0995a; --warm-soft:#3a2a1e;
-  --ok:#7fcf8a; --ok-soft:#1f3322; --warn:#f2b860; --warn-soft:#3a2f1a;
-  --sun1:#8a5a2a; --sun2:#7a3b2a; --sea:#16303a; --land:#262f2b; --rail:#b39ae6;
+  --sea:#16303a; --land:#262f2b; --rail:#b39ae6;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);
   font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
-header{padding:8px 0 20px;border-bottom:2px solid var(--line);margin-bottom:24px}
-h1{font-size:28px;line-height:1.3;margin:0 0 6px}
-.sub{color:var(--muted);margin:0}
-h2{font-size:21px;margin:36px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
-h3{font-size:17px;margin:20px 0 8px}
-p{margin:8px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.stat b{display:block;font-size:20px;color:var(--accent)}
-.stat span{color:var(--muted);font-size:14px}
-.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;margin-right:4px;vertical-align:2px;white-space:nowrap}
-.t-free{background:var(--ok-soft);color:var(--ok)}
-.t-pay{background:var(--warm-soft);color:var(--warm)}
-.t-in{background:var(--accent-soft);color:var(--accent)}
-.note{background:var(--warn-soft);border-left:4px solid var(--warn);border-radius:8px;padding:10px 14px;margin:12px 0}
-.tip{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;margin:12px 0}
-.sunset{background:linear-gradient(135deg,var(--sun1),var(--sun2));border-radius:12px;padding:14px 18px;margin:12px 0;color:#2a1608}
-:root[data-theme="dark"] .sunset{color:#fbe9da}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sunset{color:#fbe9da}}
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl:before{content:"";position:absolute;left:65px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:56px 1fr;gap:24px;padding:8px 0;position:relative}
-.tl li:before{content:"";position:absolute;left:57px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
-.tl li.hi:before{background:var(--accent)}
-.tl li.sun:before{background:var(--warm);border-color:var(--warm)}
-.tl .time{font-weight:700;font-variant-numeric:tabular-nums;text-align:right;padding-top:2px}
-.tl .what b{display:block}
-.tl .what small{color:var(--muted);display:block;font-size:14px}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;line-height:1.3;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px}
+h2{font-size:19px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+p{margin:6px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.hl{background:var(--warm-soft);border-radius:12px;padding:12px 16px;margin:10px 0}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl .t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}
+.tl .sun .t{color:var(--warm)}
+.tl small{display:block;color:var(--muted);font-size:14px}
 .tbl{width:100%;border-collapse:collapse;font-size:15px}
-.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
-.tbl th{color:var(--muted);font-weight:600;font-size:14px}
-.tbl td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
-.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
-.route .st{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px;font-size:14px;white-space:nowrap}
-.route .ar{color:var(--muted)}
-ul.clean{padding-left:20px;margin:6px 0}
-ul.clean li{margin:3px 0}
-.check li{list-style:none;margin-left:-20px}
-.check li:before{content:"☐ ";color:var(--accent)}
-.map{display:block;width:100%;max-width:520px;height:auto;margin:4px auto}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.tbl th{font-weight:700}
+.tbl td.n,.tbl th.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+ul{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+.map{display:block;width:100%;max-width:400px;height:auto;margin:0 auto}
 .map text{font-family:inherit;fill:var(--ink)}
 .map .lbl{font-size:13px;font-weight:600}
 .map .sm{font-size:11px;fill:var(--muted)}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--muted);justify-content:center;margin-top:6px}
-.legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
-footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
-@media (max-width:520px){
-  h1{font-size:23px}
-  .tl:before{left:59px}
-  .tl li{grid-template-columns:48px 1fr;gap:24px}
-  .tl li:before{left:51px}
-  .tl .time{font-size:15px}
-  .tbl{font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);justify-content:center}
+.legend i{display:inline-block;width:20px;border-top:3px solid;vertical-align:middle;margin-right:5px}
+footer{margin-top:28px;color:var(--muted);font-size:12px}
+@media (max-width:520px){h1{font-size:22px}.tl li{grid-template-columns:46px 1fr;gap:10px}}
+@media print{
+  body{background:#fff;font-size:13px;line-height:1.6}
+  .wrap{padding:0;max-width:none}
+  h1{font-size:22px} h2{font-size:16px;margin:16px 0 8px;break-after:avoid}
+  .card,.hl{padding:10px 14px;margin:8px 0;break-inside:avoid}
+  .tl li{padding:4px 0}
+  .tl small,.tbl{font-size:12px}
+  .map{max-width:250px}
+  footer{margin-top:10px}
 }
-@media print{body{background:#fff}.card,.stat{break-inside:avoid}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<header>
-  <h1>VivoCity + 圣淘沙 日落行</h1>
-  <p class="sub">出发地：Corporation Rd（649814）、Clementi Ave 2（120333）· 2 人 · 傍晚出发，全程公共交通</p>
-</header>
+<h1>VivoCity + 圣淘沙 日落行</h1>
+<p class="sub">2 人 · 傍晚出发 · 全程公共交通 · 每人约 S$55–90</p>
 
-<!-- ============ 概览 ============ -->
-<h2>行程概览</h2>
-<div class="card">
-  <p><b>16:45 Clementi 地铁站集合</b> → 地铁到 HarbourFront → <b>VivoCity</b> 小坐 → <b>18:15 从 HarbourFront 坐缆车去圣淘沙</b> → <b>换圣淘沙线缆车往西，迎着海上日落</b> → <b>Siloso 海滩傍晚散步</b> → 免费单轨列车回 <b>VivoCity 吃晚饭</b> → 地铁回家，约 <b>22:00 到家</b>。</p>
-</div>
-<div class="grid">
-  <div class="stat"><b>约 5 小时</b><span>16:45 集合，21:15 结束</span></div>
-  <div class="stat"><b>全程公共交通</b><span>地铁 + 缆车 + 单轨列车</span></div>
-  <div class="stat"><b>户外步行约 25 分钟</b><span>只有傍晚海边散步那一段</span></div>
-  <div class="stat"><b>S$55–90 / 人</b><span>交通、缆车和两顿饭</span></div>
-</div>
-<div class="sunset">
-  <b>🌅 日落时间：</b>11 月底新加坡约 <b>18:55–19:00</b> 日落（12 月约 19:00–19:10）。<b>18:20 起</b>是金色时段，日落后到 <b>19:20 左右</b>天边还有晚霞。缆车安排在 18:15–19:00 之间坐。
+<div class="hl">
+  <b>一句话：</b>16:45 Clementi 地铁站集合 → VivoCity 下午茶 → 坐缆车去圣淘沙，换圣淘沙线迎着海上日落 → 傍晚海边散步 → 单轨列车回 VivoCity 吃晚饭 → 21:15 坐地铁回家。
 </div>
 
-<!-- ============ 路线图 ============ -->
-<h2>一、路线图</h2>
+<h2>1. 集合</h2>
 <div class="card">
-  <p>从 VivoCity 出发，最后回到 VivoCity，走一个圈，不走回头路。</p>
-  <svg class="map" viewBox="0 0 360 340" role="img" aria-label="路线示意图：从 HarbourFront 坐缆车往南到圣淘沙，换圣淘沙线往西到 Siloso Point，沿海滩走到 Beach Station，坐单轨列车回 VivoCity">
+  <p><b>16:45 在 Clementi 地铁站（EW23）、往 Pasir Ris 方向的站台汇合</b>，上同一节车厢。</p>
+  <ul>
+    <li><b>Corporation Rd（649814）：</b>16:25 出门，从 Lakeside 站上车，坐 3 站到 Clementi，上车后发消息说车厢号。</li>
+    <li><b>Clementi Ave 2（120333）：</b>16:35 出门，步行到 Clementi 站。</li>
+  </ul>
+  <p>去程：Clementi → Buona Vista 换环线（黄线），坐下一站是 one-north 的车 → HarbourFront，约 30 分钟。</p>
+</div>
+
+<h2>2. 行程</h2>
+<div class="card">
+<ul class="tl">
+  <li><span class="t">16:45</span><span>Clementi 站集合，坐地铁去 HarbourFront</span></li>
+  <li><span class="t">17:20</span><span>VivoCity 下午茶，买水<small>出地铁就是商场，不用走室外</small></span></li>
+  <li><span class="t">17:55</span><span>走室内通道到缆车站（HarbourFront Tower 2），买 Sky Pass<small>先确认缆车在运行再买票</small></span></li>
+  <li class="sun"><span class="t">18:15</span><span>🌅 缆车 HarbourFront → Sentosa<small>约 10 分钟，看港口，日落在右手边</small></span></li>
+  <li class="sun"><span class="t">18:35</span><span>🌅 换圣淘沙线缆车 → Siloso Point<small>往西开，正对海上日落（约 18:55–19:00）</small></span></li>
+  <li class="sun"><span class="t">19:10</span><span>🌊 沿 Siloso 海滩散步到 Beach Station<small>约 20 分钟，天已经凉了，是全程唯一一段户外步行</small></span></li>
+  <li><span class="t">19:35</span><span>Beach Station 坐单轨列车回 VivoCity<small>离岛免费，约 10 分钟</small></span></li>
+  <li><span class="t">19:50</span><span>VivoCity 晚饭、逛街<small>饭后可以去屋顶 Sky Park 看夜景，商场 22:00 关门</small></span></li>
+  <li><span class="t">21:15</span><span>坐地铁回家<small>环线坐下一站是 Telok Blangah 的车，到 Buona Vista 换东西线；约 22:05 前两人都到家</small></span></li>
+</ul>
+</div>
+
+<div class="card">
+  <svg class="map" viewBox="0 0 360 340" role="img" aria-label="路线示意图：HarbourFront 坐缆车到圣淘沙，换圣淘沙线到 Siloso Point，沿海滩走到 Beach Station，坐单轨列车回 VivoCity">
     <rect x="0" y="0" width="360" height="130" fill="var(--land)"/>
     <rect x="0" y="130" width="360" height="45" fill="var(--sea)"/>
     <rect x="0" y="175" width="360" height="165" fill="var(--sea)" opacity=".55"/>
@@ -125,37 +110,27 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid va
     <text x="350" y="20" text-anchor="end" class="sm">↑ 北</text>
     <text x="245" y="157" text-anchor="middle" class="sm">海峡</text>
     <text x="12" y="199" class="sm">圣淘沙岛</text>
-
-    <!-- cable car: HarbourFront -> Sentosa -->
     <line x1="170" y1="70" x2="170" y2="215" stroke="var(--accent)" stroke-width="4"/>
     <polygon points="162,146 178,146 170,160" fill="var(--accent)"/>
-    <!-- Sentosa Line -->
     <line x1="170" y1="215" x2="62" y2="222" stroke="var(--accent)" stroke-width="4"/>
     <polygon points="92,212 92,228 78,220" fill="var(--accent)"/>
-    <!-- beach walk -->
     <path d="M62 222 Q60 275 150 290" fill="none" stroke="var(--warm)" stroke-width="3.5" stroke-dasharray="7 5"/>
     <polygon points="130,280 136,296 148,289" fill="var(--warm)"/>
-    <!-- Sentosa Express -->
     <path d="M158 290 Q320 290 320 215 L320 90" fill="none" stroke="var(--rail)" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
     <polygon points="312,106 328,106 320,92" fill="var(--rail)"/>
-
     <circle cx="22" cy="255" r="10" fill="var(--warm)" opacity=".85"/>
     <text x="22" y="277" text-anchor="middle" class="sm">日落</text>
-
     <circle cx="170" cy="70" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
     <text x="156" y="66" text-anchor="end" class="lbl">① HarbourFront</text>
-    <text x="156" y="82" text-anchor="end" class="sm">缆车站，从这里上车</text>
+    <text x="156" y="82" text-anchor="end" class="sm">缆车站</text>
     <rect x="236" y="56" width="100" height="30" rx="6" fill="var(--card)" stroke="var(--rail)" stroke-width="2"/>
     <text x="286" y="76" text-anchor="middle" class="lbl">④ VivoCity</text>
     <text x="286" y="46" text-anchor="middle" class="sm">起点 · 晚饭 · 地铁</text>
-
     <circle cx="170" cy="215" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
     <text x="184" y="211" class="lbl">② Sentosa 缆车站</text>
     <text x="184" y="227" class="sm">换圣淘沙线</text>
-
     <circle cx="62" cy="222" r="8" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/>
     <text x="50" y="246" class="lbl">③ Siloso Point</text>
-
     <circle cx="150" cy="290" r="8" fill="var(--card)" stroke="var(--rail)" stroke-width="3"/>
     <text x="150" y="314" text-anchor="middle" class="lbl">Beach Station</text>
     <text x="150" y="330" text-anchor="middle" class="sm">单轨列车站</text>
@@ -163,211 +138,44 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid va
   </svg>
   <div class="legend">
     <span><i style="border-color:var(--accent)"></i>缆车</span>
-    <span><i style="border-color:var(--warm);border-top-style:dashed"></i>海边散步（约 20 分钟）</span>
+    <span><i style="border-color:var(--warm);border-top-style:dashed"></i>步行</span>
     <span><i style="border-color:var(--rail);border-top-style:dotted"></i>单轨列车（免费）</span>
   </div>
-  <p style="text-align:center"><small>示意图，不按比例</small></p>
 </div>
 
-<!-- ============ 集合 ============ -->
-<h2>二、集合与去程</h2>
+<h2>3. 费用（每人）</h2>
 <div class="card">
-  <h3>16:45 Clementi 地铁站（EW23），站台汇合</h3>
-  <div class="scroll">
-  <table class="tbl">
-    <tr><th>出发地</th><th>路线</th><th>出门时间</th></tr>
-    <tr><td>649814<br><small>Parc Vista, 458 Corporation Rd</small></td>
-        <td>步行到 <b>Lakeside 站（EW26）</b>，东西线（绿线）往 <b>Pasir Ris</b> 方向，3 站到 Clementi，约 7 分钟</td>
-        <td class="num"><b>16:25</b></td></tr>
-    <tr><td>120333<br><small>Clementi Ave 2</small></td>
-        <td>步行到 <b>Clementi 站</b>，约 5–10 分钟</td>
-        <td class="num"><b>16:35</b></td></tr>
-  </table>
-  </div>
-  <p><b>汇合方式：</b>从 Lakeside 上车的人发消息告知车厢号；在 Clementi 上车的人进闸后，到<b>往 Pasir Ris 方向的站台</b>上同一节车厢，两人都不用下车。</p>
-  <div class="route">
-    <span class="st">Clementi EW23</span><span class="ar">→ 2 站 →</span>
-    <span class="st">Buona Vista 换乘</span><span class="ar">→ 环线（黄线），下一站为 one-north 的方向，7 站 →</span>
-    <span class="st">HarbourFront CC29</span>
-  </div>
-  <ul class="clean">
-    <li>全程约 30–35 分钟，每人车费约 S$1.5–2（刷卡或 SimplyGo）。</li>
-    <li>环线现已连成环，站台显示的终点站可能是 Marina Bay，以“下一站 one-north”为准。</li>
-    <li>HarbourFront 站出闸后跟随 VivoCity 指示牌，直接进入商场 B2，不经过室外。</li>
+<table class="tbl">
+  <tr><td>地铁往返</td><td class="n">S$3–4</td></tr>
+  <tr><td>缆车 Sky Pass（两条缆车线都能坐，居民/学生可能有优惠）</td><td class="n">约 S$35</td></tr>
+  <tr><td>下午茶</td><td class="n">S$6–12</td></tr>
+  <tr><td>晚饭</td><td class="n">S$12–40</td></tr>
+  <tr><td>单轨列车回 VivoCity</td><td class="n">免费</td></tr>
+  <tr><th>合计</th><th class="n">约 S$56–91</th></tr>
+</table>
+</div>
+
+<h2>4. 吃什么（都在 VivoCity）</h2>
+<div class="card">
+  <ul>
+    <li><b>下午茶：</b>美食广场 Food Republic 的 kaya 吐司、甜品，或者咖啡厅，少吃一点。</li>
+    <li><b>晚饭，实惠：</b>Food Republic 的鸡饭、叻沙、炒粿条，每人约 S$8–15。</li>
+    <li><b>晚饭，正餐：</b>鼎泰丰、海底捞，每人约 S$25–45。晚饭高峰可以在单轨列车上先用 App 取号。</li>
   </ul>
 </div>
 
-<!-- ============ 时间表 ============ -->
-<h2>三、行程时间表</h2>
+<h2>5. 注意事项</h2>
 <div class="card">
-<ul class="tl">
-  <li><span class="time">16:45</span><span class="what"><b>Clementi 站汇合，乘地铁前往 HarbourFront</b><small>Buona Vista 换乘环线</small></span></li>
-  <li class="hi"><span class="time">17:20</span><span class="what"><b>VivoCity：下午茶、休息</b> <span class="tag t-in">室内</span><small>吃点小食垫肚子（晚饭在 19:50），上洗手间，B2 FairPrice 买水。</small></span></li>
-  <li><span class="time">17:55</span><span class="what"><b>步行至缆车站</b> <span class="tag t-in">室内</span><small>VivoCity → HarbourFront Centre → HarbourFront Tower 2，室内通道约 8–10 分钟。1 楼售票处买 Sky Pass，坐电梯到 15 楼上车。</small></span></li>
-  <li class="sun"><span class="time">18:15</span><span class="what"><b>🌅 缆车（Mount Faber Line）：HarbourFront → Sentosa</b> <span class="tag t-pay">Sky Pass</span><small>往南跨过海峡，俯瞰港口、货轮和圣淘沙，约 10 分钟。日落方向在<b>右手边</b>。</small></span></li>
-  <li class="sun"><span class="time">18:35</span><span class="what"><b>🌅 缆车（Sentosa Line）：Sentosa → Siloso Point</b> <span class="tag t-pay">Sky Pass 已含</span><small>下车后按“Sentosa Line”指示牌步行几分钟换乘。这段往西，<b>正前方就是海上日落</b>，约 10–15 分钟。</small></span></li>
-  <li><span class="time">18:55</span><span class="what"><b>Siloso Point：看日落</b> <span class="tag t-free">免费</span><small>可选：缆车站旁的 Fort Siloso 空中步道，<b>乘电梯</b>上到 11 层楼高度看海上晚霞，停留 5–10 分钟。</small></span></li>
-  <li class="sun"><span class="time">19:10</span><span class="what"><b>🌊 Siloso 海滩散步至 Beach Station</b> <span class="tag t-free">免费</span><small>沿海边步道往东约 20 分钟，天色渐暗、海风凉爽。沿途有海滩酒吧可以坐下休息。终点即单轨列车站。</small></span></li>
-  <li><span class="time">19:35</span><span class="what"><b>Sentosa Express：Beach Station → VivoCity</b> <span class="tag t-free">离岛免费</span><small>约 10 分钟，到达 VivoCity 3 楼。</small></span></li>
-  <li class="hi"><span class="time">19:50</span><span class="what"><b>VivoCity：晚饭、逛街</b> <span class="tag t-in">室内</span><small>饭后可上 3 楼屋顶 Sky Park（免费），看对岸圣淘沙夜景。商场 22:00 关门。</small></span></li>
-  <li><span class="time">21:15</span><span class="what"><b>HarbourFront 乘地铁回家</b><small>环线往下一站为 Telok Blangah 的方向，Buona Vista 换东西线。Clementi 约 21:50 到家；Lakeside 下车约 22:05 到家。</small></span></li>
-</ul>
-</div>
-
-<!-- ============ 交通与票务 ============ -->
-<h2>四、交通与票务</h2>
-<div class="card">
-  <div class="scroll">
-  <table class="tbl">
-    <tr><th>交通</th><th>区间</th><th>费用</th><th>运营时间</th></tr>
-    <tr><td><b>地铁</b></td><td>往返 Clementi / Lakeside ⇄ HarbourFront</td><td class="num">约 S$3–4</td><td>回程最晚 <b>22:45</b> 前进 HarbourFront 站（见下方）</td></tr>
-    <tr><td><b>缆车 Mount Faber Line</b></td><td>HarbourFront → Sentosa</td><td rowspan="2">Sky Pass 往返<br>成人约 <b>S$35</b></td><td rowspan="2">约 8:45–22:00<br>最后上车 21:30</td></tr>
-    <tr><td><b>缆车 Sentosa Line</b></td><td>Sentosa → Siloso Point</td></tr>
-    <tr><td><b>Sentosa Express 单轨列车</b></td><td>Beach Station → VivoCity</td><td class="num">离岛免费</td><td>约 7:00–24:00</td></tr>
-  </table>
-  </div>
-  <ul class="clean">
-    <li><b>Sky Pass：</b>当天有效，含两条缆车线。新加坡居民和学生在官网（Mount Faber Leisure）常有优惠价。</li>
-    <li><b>Sky Pass 的回程</b>可以不用，也可以用来坐夜景缆车回 HarbourFront，见“备选方案 B”。</li>
-    <li><b>上岛费：</b>坐缆车上岛，不需另付单轨列车上岛费（约 S$4）；岛上和离岛乘单轨列车均免费。</li>
-    <li><b>购票：</b>建议到现场确认缆车正常运行后再买；如需提前网购，选择不限日期（open-dated）的票。</li>
-  </ul>
-
-  <h3>回程末班车</h3>
-  <div class="scroll">
-  <table class="tbl">
-    <tr><th>区间</th><th>末班车（参考）</th><th>说明</th></tr>
-    <tr><td><b>环线</b> HarbourFront → Buona Vista<br><small>下一站为 Telok Blangah 的方向</small></td><td class="num"><b>约 23:00</b></td><td>整段回程中最早收车的一段，决定最晚出发时间</td></tr>
-    <tr><td><b>东西线</b> Buona Vista → Clementi / Lakeside<br><small>往 Tuas Link 方向</small></td><td class="num">约 00:15</td><td>时间宽裕</td></tr>
-    <tr><td><b>备用：东北线</b> HarbourFront → Outram Park，换东西线往 Tuas Link</td><td class="num">需当天确认</td><td>环线故障或错过末班时使用</td></tr>
-  </table>
-  </div>
-  <div class="note"><b>最晚 22:45 前进入 HarbourFront 站。</b>按主行程 21:15 出发，有 1 小时以上余量；加看灯光秀（21:05 离岛）或坐夜景缆车（21:30 前上车）也都来得及。末班时间来自 SMRT 及第三方时刻表，环线 2026 年 7 月延长后可能有调整，当天请在 SMRT 或 MyTransport App 中查看 HarbourFront 站的实时末班时间。周五、周六及节假日前夕的末班车可能不同。</div>
-</div>
-
-<!-- ============ 餐饮 ============ -->
-<h2>五、餐饮</h2>
-<div class="card">
-  <h3>下午茶：VivoCity（17:20）</h3>
-  <p>美食广场 Food Republic 的 kaya 吐司、甜品、饮料，或商场内咖啡厅，每人约 <b>S$6–12</b>。少量即可。</p>
-
-  <h3>晚饭：VivoCity（19:50）</h3>
-  <div class="scroll">
-  <table class="tbl">
-    <tr><th>类型</th><th>推荐</th><th>每人约</th></tr>
-    <tr><td>本地菜，快捷实惠</td><td>美食广场 <b>Food Republic</b>：鸡饭、叻沙、炒粿条、烧腊</td><td class="num">S$8–15</td></tr>
-    <tr><td>正餐</td><td><b>鼎泰丰</b>（小笼包、炒饭）、<b>海底捞</b>（火锅）等连锁餐厅</td><td class="num">S$25–45</td></tr>
-    <tr><td>饭后甜品</td><td>商场内甜品店、奶茶店</td><td class="num">S$5–10</td></tr>
-  </table>
-  </div>
-  <p><small>19:30–20:30 为晚饭高峰。热门餐厅可在单轨列车上用 App 提前取号。餐厅一般 21:30 左右最后点单。</small></p>
-
-  <h3>可选：在海边吃晚饭</h3>
-  <p><b>Coastes</b>（Siloso 海滩，西餐、汉堡、意面，每人约 S$35–55），位于散步路线上，靠近 Beach Station。周末建议订位。</p>
-</div>
-
-<!-- ============ 预算 ============ -->
-<h2>六、费用预算（每人）</h2>
-<div class="scroll">
-<table class="tbl">
-  <tr><th>项目</th><th>经济</th><th>舒适</th><th>说明</th></tr>
-  <tr><td>地铁往返</td><td class="num">S$3</td><td class="num">S$4</td><td>刷卡</td></tr>
-  <tr><td>缆车 Sky Pass</td><td class="num">S$35</td><td class="num">S$35</td><td>居民/学生价可能更低</td></tr>
-  <tr><td>下午茶</td><td class="num">S$6</td><td class="num">S$12</td><td>VivoCity</td></tr>
-  <tr><td>晚饭</td><td class="num">S$12</td><td class="num">S$40</td><td>美食广场 / 餐厅</td></tr>
-  <tr><td>单轨列车</td><td class="num">S$0</td><td class="num">S$0</td><td>离岛免费</td></tr>
-  <tr><th>合计</th><th class="num">约 S$56</th><th class="num">约 S$91</th><th></th></tr>
-</table>
-</div>
-<p><small>加看 Wings of Time 灯光秀，每人另加约 S$19–25。</small></p>
-
-<!-- ============ 开放时间 ============ -->
-<h2>七、开放时间对照</h2>
-<div class="scroll">
-<table class="tbl">
-  <tr><th>地点 / 交通</th><th>开放时间</th><th>行程中的时间</th><th>余量</th></tr>
-  <tr><td>VivoCity</td><td class="num">10:00–22:00<br><small>餐厅最后点单约 21:30</small></td><td class="num">17:20–17:55<br>19:50–21:15</td><td>✅ 充足</td></tr>
-  <tr><td>缆车（两条线）</td><td class="num">8:45–22:00<br><small>最后上车 21:30</small></td><td class="num">18:15–18:55</td><td>✅ 充足</td></tr>
-  <tr><td>Fort Siloso 空中步道</td><td>白天至晚上</td><td class="num">18:55（可选）</td><td>✅ 以官网为准</td></tr>
-  <tr><td>Siloso 海滩</td><td>全天</td><td class="num">19:10–19:30</td><td>✅</td></tr>
-  <tr><td>Sentosa Express</td><td class="num">约 7:00–24:00</td><td class="num">19:35</td><td>✅ 充足</td></tr>
-  <tr><td>Wings of Time（可选）</td><td class="num">19:40 / 20:40</td><td class="num">20:40</td><td>✅</td></tr>
-  <tr><td>地铁末班车（HarbourFront 环线往 Buona Vista）</td><td class="num">约 23:00</td><td class="num">21:15</td><td>✅ 余量约 1 小时 45 分</td></tr>
-</table>
-</div>
-
-<!-- ============ 运营状态 ============ -->
-<h2>八、运营状态与出发前确认</h2>
-<p>停运分两种：<b>年度维护</b>会提前公布，可以避开；<b>雷雨临时暂停</b>只能当天确认。以下为截至 2026 年 11 月下旬的公开信息。</p>
-<div class="scroll">
-<table class="tbl">
-  <tr><th>项目</th><th>2026 年维护停运</th><th>11–12 月停运公告</th><th>停运时的替代方式</th></tr>
-  <tr><td><b>缆车 Mount Faber Line</b></td><td>9 月 2–9 日，已结束</td><td>✅ 暂无；缆车上的宝可梦主题活动持续到 2027 年 1 月 21 日</td><td>从 VivoCity 3 楼乘 Sentosa Express 上岛（约 S$4），在 Beach Station 附近看日落</td></tr>
-  <tr><td><b>缆车 Sentosa Line</b></td><td>9 月 11–18 日，已结束</td><td>✅ 暂无</td><td>乘 Sentosa Express 到 Beach Station，在海滩东段看日落、散步</td></tr>
-  <tr><td><b>Sentosa Express</b></td><td>暂无记录</td><td>✅ 暂无；10 月下旬仍有列车正常运行记录</td><td>步行 Sentosa Boardwalk 回 VivoCity，免费，有顶棚和自动步道，约 15 分钟</td></tr>
-  <tr><td><b>地铁 东西线、环线</b></td><td>环线上半年有过周末提早收车，已结束</td><td>✅ 暂无</td><td>东北线（紫线）HarbourFront ⇄ Outram Park，换乘东西线</td></tr>
-  <tr><td><b>Wings of Time</b>（可选）</td><td>⚠️ 每年 11 月约有 2 周维护，往年在 11 月上中旬，2026 年日期未公布</td><td>⚠️ 未确定</td><td>可选项目，不影响主行程</td></tr>
-</table>
-</div>
-<div class="note">维护信息来自转载官方公告的旅游网站和售票平台，<b>只能说明没有已知的计划停运</b>。雷雨期间缆车会暂停，需当天确认。</div>
-
-<h3>确认时间点</h3>
-<div class="scroll">
-<table class="tbl">
-  <tr><th>时间</th><th>确认内容</th><th>渠道</th></tr>
-  <tr><td class="num"><b>出发前 1–2 天</b></td><td>缆车临时维护公告</td><td>mountfaberleisure.com；Mount Faber Leisure 的 Facebook / Instagram</td></tr>
-  <tr><td class="num"><b>当天 15:30</b></td><td>傍晚是否有雷雨</td><td>myENV App（NEA 官方，含雨云雷达、闪电警报）</td></tr>
-  <tr><td class="num"><b>出门前 16:15</b></td><td>东西线、环线是否正常</td><td>SMRT X / Telegram；LTA MyTransport App</td></tr>
-  <tr><td class="num"><b>17:55 买票前</b></td><td>缆车是否运行</td><td>HarbourFront Tower 2 售票处</td></tr>
-</table>
-</div>
-
-<!-- ============ 备选方案 ============ -->
-<h2>九、备选方案</h2>
-<div class="card">
-  <h3>🌧 方案 A：雷雨 / 阴天</h3>
-  <p>缆车停运或看不到日落时：VivoCity 逛街、吃饭；可乘 Sentosa Express（约 S$4）到 Resorts World，逛商场、在 Malaysian Food Street 吃马来西亚小吃（每人约 S$10–20），全程室内。缆车票不提前买，留到天气好的日子。</p>
-
-  <h3>🌃 方案 B：坐缆车看夜景回 VivoCity</h3>
-  <p>海边散步到 Beach Station 后，乘 Sentosa Express 到 <b>Imbiah 站</b>（免费，1 站），步行几分钟到 Sentosa 缆车站，<b>用 Sky Pass 回程坐缆车回 HarbourFront</b>，看港口夜景，下车即 VivoCity。<b>需在 21:30 前上车。</b>Sky Pass 往返都用上，路线同样不走回头路。</p>
-
-  <h3>🎆 方案 C：加看 Wings of Time 灯光秀</h3>
-  <p>19:30 在 Siloso 海滩的 Coastes 吃晚饭 → 20:40 看灯光秀（Beach Station 旁，约 20 分钟，标准票约 S$19–25）→ 21:05 乘 Sentosa Express 回 VivoCity → 地铁回家，约 22:15 到家。<b>购票选 20:40 场次</b>，19:40 场次与日落时段冲突。</p>
-</div>
-
-<!-- ============ 其他景点 ============ -->
-<h2>十、圣淘沙其他景点参考</h2>
-<div class="scroll">
-<table class="tbl">
-  <tr><th>项目</th><th>简介</th><th>价格（成人）</th><th>备注</th></tr>
-  <tr><td><b>Singapore Oceanarium 海洋馆</b> <span class="tag t-in">室内</span></td><td>原 S.E.A. 海洋馆，2025 年改造后重开，参观约 1.5–2 小时</td><td class="num">约 S$50–55</td><td>约 10:00–19:00，适合雨天</td></tr>
-  <tr><td><b>Skyline Luge 斜坡滑车</b></td><td>无动力滑车，可自行控制速度</td><td class="num">约 S$33（3 次）</td><td>平日约开到 19:30，周五、六到 21:00</td></tr>
-  <tr><td><b>SkyHelix</b></td><td>露天旋转观景台，升至 35 米</td><td class="num">约 S$20</td><td>可看日落</td></tr>
-  <tr><td><b>Sensoryscape</b></td><td>连接 Resorts World 与海滩的花园步道，夜间有灯光</td><td class="num"><span class="tag t-free">免费</span></td><td>灯光约 19:30–21:15</td></tr>
-  <tr><td><b>Mount Faber Peak 花芭山顶</b></td><td>缆车最北站，观景台、餐厅</td><td class="num">Sky Pass 可达</td><td>从 HarbourFront 往北坐缆车</td></tr>
-  <tr><td><b>Palawan 吊桥</b></td><td>“亚洲大陆最南端”</td><td class="num"><span class="tag t-free">免费</span></td><td>位于岛的另一侧，日间无遮阳</td></tr>
-  <tr><td><b>环球影城 USS</b></td><td>主题乐园</td><td class="num">约 S$80+</td><td>需一整天</td></tr>
-</table>
-</div>
-
-<!-- ============ 出发前检查 ============ -->
-<h2>十一、出发前检查</h2>
-<div class="card">
-  <ul class="clean check">
-    <li>出发前 1–2 天：查缆车有无临时维护</li>
-    <li>当天 15:30：查看傍晚天气，确定主方案或雨天方案</li>
-    <li>出门前：确认地铁运行正常，查好 HarbourFront 环线末班时间</li>
-    <li>交通卡 / 银行卡余额充足</li>
-    <li>手机充满电，带充电宝</li>
-    <li>折叠伞；驱蚊液（傍晚海边有蚊子）</li>
-    <li>如选正餐或海边餐厅：提前订位或取号</li>
+  <ul>
+    <li><b>回程末班车：</b>HarbourFront 环线往 Buona Vista 方向约 <b>23:00</b>，最晚 <b>22:45</b> 前进站。出门前在 SMRT / MyTransport App 确认。</li>
+    <li><b>缆车：</b>每天约 8:45–22:00，最后上车 21:30。2026 年的年度维护已在 9 月结束，打雷时会临时暂停。</li>
+    <li><b>天气：</b>11–12 月下午常有雷阵雨，当天 15:30 用 myENV App 看一下。带折叠伞和驱蚊液。</li>
+    <li><b>下雨备选：</b>不坐缆车，就在 VivoCity 逛街吃饭，或者坐单轨列车（约 S$4）去 Resorts World 逛室内。</li>
+    <li><b>可选加项：</b>想看 Wings of Time 海上灯光秀，就 19:30 在海滩边的 Coastes 吃晚饭，看 20:40 那场（约 S$19–25），21:05 坐单轨列车回去，也赶得上地铁。</li>
   </ul>
 </div>
 
-<footer>
-  日落时间按 2026 年 11 月底计算。价格与开放时间参考 Sentosa、Mount Faber Leisure、Resorts World Sentosa 官网及主要售票平台，标注“约”的项目可能有变动，出发前请以官网为准。<br>
-  sentosa.com.sg · mountfaberleisure.com · rwsentosa.com · vivocity.com.sg · myENV · SMRT
-</footer>
+<footer>价格和时间为 2026 年 11 月的参考信息，出发前请以官网为准：sentosa.com.sg · mountfaberleisure.com · vivocity.com.sg</footer>
 
 </div>
 </body>
